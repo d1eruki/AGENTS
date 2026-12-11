@@ -11,6 +11,8 @@
 ```text
 .
 ├── global.md
+├── project-setup/
+│   └── index.md
 ├── image-generation/
 │   └── index.md
 ├── diagnostics/
@@ -71,32 +73,33 @@
 
 ## Каталог инструкций
 
-| Инструкция | Назначение |
-| --- | --- |
-| [`global.md`](./global.md) | Общие правила, план перед правками, маршрутизация и поддержание документации. |
-| [`image-generation/index.md`](./image-generation/index.md) | Сохранение пропорций и границ содержимого, отсутствие свечения на прозрачных изображениях. |
-| [`diagnostics/index.md`](./diagnostics/index.md) | Выбор этапов диагностики неисправностей в приложениях, системе, сети и оборудовании. |
-| [`diagnostics/references/investigation.md`](./diagnostics/references/investigation.md) | Симптомы, исходное состояние, логи и проверяемые гипотезы. |
-| [`diagnostics/references/experiments.md`](./diagnostics/references/experiments.md) | Минимальные тесты, безопасные исправления, откат и условия остановки. |
-| [`diagnostics/references/reporting.md`](./diagnostics/references/reporting.md) | Промежуточные и итоговые диагностические отчёты. |
-| [`frontend/index.md`](./frontend/index.md) | Выбор ветки по задаче и стеку фронтенда. |
-| [`frontend/references/engineering.md`](./frontend/references/engineering.md) | Сквозная архитектура и диагностика интерфейса. |
-| [`frontend/references/3d-scenes.md`](./frontend/references/3d-scenes.md) | Масштаб моделей, владение 3D-сценой, оптика, диагностика артефактов и производительность рендера. |
-| [`frontend/references/maintenance.md`](./frontend/references/maintenance.md) | Совместимое обновление среды, зависимостей и инструментов. |
-| [`frontend/references/verification.md`](./frontend/references/verification.md) | Устойчивые тесты и соразмерная проверка изменений. |
-| [`frontend/references/tailwind.md`](./frontend/references/tailwind.md) | Оформление с Tailwind CSS, токенами и вариантами. |
-| [`frontend/references/vue.md`](./frontend/references/vue.md) | Компоненты Vue, реактивность и владение состоянием. |
-| [`project-documents/index.md`](./project-documents/index.md) | Выбор правил для содержания проектных документов и оценок работ. |
-| [`project-documents/references/content.md`](./project-documents/references/content.md) | Границы содержания документа и разделение фактов, требований и планов. |
-| [`project-documents/references/estimates.md`](./project-documents/references/estimates.md) | Оценка сроков и стоимости по подтверждённому объёму работ. |
-| [`figma/index.md`](./figma/index.md) | Выбор ветки по виду работы в Figma. |
-| [`figma/references/design-system.md`](./figma/references/design-system.md) | Аудит, рефакторинг и внедрение дизайн-системы; переходы к подробным справочникам. |
-| [`figma/references/layout-basics.md`](./figma/references/layout-basics.md) | Общие правила компоновки элементов Figma и сохранения ручных правок. |
-| [`figma/references/layout-structure.md`](./figma/references/layout-structure.md) | Страницы Figma на сетке с переменными; API-нюансы в соседнем справочнике. |
-| [`figma/references/design-to-code-sections.md`](./figma/references/design-to-code-sections.md) | Перенос существующей страницы Figma в код по секциям. |
-| [`figma/references/design-to-code-compiler.md`](./figma/references/design-to-code-compiler.md) | Детерминированная генерация HTML/CSS из данных Figma и числовая проверка. |
-| [`figma/references/design-to-code-architecture.md`](./figma/references/design-to-code-architecture.md) | Устройство генератора Figma → код, формат IR и этапы его разработки. |
-| [`figma/references/wireframes.md`](./figma/references/wireframes.md) | Десктопные низкодетализированные вайрфреймы лендингов; переходы к подробным справочникам. |
-| [`macos/index.md`](./macos/index.md) | Проектирование и проверка нативных интерфейсов macOS. |
-| [`timeweb/index.md`](./timeweb/index.md) | Развёртывание на Timeweb, DNS, почта и HTTPS. |
-| [`job-application/index.md`](./job-application/index.md) | Персонализированные отклики на вакансии по резюме. |
+| Инструкция                                                                                             | Назначение                                                                                        |
+| ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------- |
+| [`global.md`](./global.md)                                                                             | Общие правила, план перед правками, маршрутизация и поддержание документации.                     |
+| [`project-setup/index.md`](./project-setup/index.md)                                                  | Git, структура каталогов, именование и хранение ресурсов.                                       |
+| [`image-generation/index.md`](./image-generation/index.md)                                             | Сохранение пропорций и границ содержимого, отсутствие свечения на прозрачных изображениях.        |
+| [`diagnostics/index.md`](./diagnostics/index.md)                                                       | Выбор этапов диагностики неисправностей в приложениях, системе, сети и оборудовании.              |
+| [`diagnostics/references/investigation.md`](./diagnostics/references/investigation.md)                 | Симптомы, исходное состояние, логи и проверяемые гипотезы.                                        |
+| [`diagnostics/references/experiments.md`](./diagnostics/references/experiments.md)                     | Минимальные тесты, безопасные исправления, откат и условия остановки.                             |
+| [`diagnostics/references/reporting.md`](./diagnostics/references/reporting.md)                         | Промежуточные и итоговые диагностические отчёты.                                                  |
+| [`frontend/index.md`](./frontend/index.md)                                                             | Выбор ветки по задаче и стеку фронтенда.                                                          |
+| [`frontend/references/engineering.md`](./frontend/references/engineering.md)                           | Сквозная архитектура и диагностика интерфейса.                                                    |
+| [`frontend/references/3d-scenes.md`](./frontend/references/3d-scenes.md)                               | Масштаб моделей, владение 3D-сценой, оптика, диагностика артефактов и производительность рендера. |
+| [`frontend/references/maintenance.md`](./frontend/references/maintenance.md)                           | Совместимое обновление среды, зависимостей и инструментов.                                        |
+| [`frontend/references/verification.md`](./frontend/references/verification.md)                         | Устойчивые тесты и соразмерная проверка изменений.                                                |
+| [`frontend/references/tailwind.md`](./frontend/references/tailwind.md)                                 | Оформление с Tailwind CSS, токенами и вариантами.                                                 |
+| [`frontend/references/vue.md`](./frontend/references/vue.md)                                           | Компоненты Vue, реактивность и владение состоянием.                                               |
+| [`project-documents/index.md`](./project-documents/index.md)                                           | Выбор правил для содержания проектных документов и оценок работ.                                  |
+| [`project-documents/references/content.md`](./project-documents/references/content.md)                 | Границы содержания документа и разделение фактов, требований и планов.                            |
+| [`project-documents/references/estimates.md`](./project-documents/references/estimates.md)             | Оценка сроков и стоимости по подтверждённому объёму работ.                                        |
+| [`figma/index.md`](./figma/index.md)                                                                   | Выбор ветки по виду работы в Figma.                                                               |
+| [`figma/references/design-system.md`](./figma/references/design-system.md)                             | Аудит, рефакторинг и внедрение дизайн-системы; переходы к подробным справочникам.                 |
+| [`figma/references/layout-basics.md`](./figma/references/layout-basics.md)                             | Общие правила компоновки элементов Figma и сохранения ручных правок.                              |
+| [`figma/references/layout-structure.md`](./figma/references/layout-structure.md)                       | Страницы Figma на сетке с переменными; API-нюансы в соседнем справочнике.                         |
+| [`figma/references/design-to-code-sections.md`](./figma/references/design-to-code-sections.md)         | Перенос существующей страницы Figma в код по секциям.                                             |
+| [`figma/references/design-to-code-compiler.md`](./figma/references/design-to-code-compiler.md)         | Детерминированная генерация HTML/CSS из данных Figma и числовая проверка.                         |
+| [`figma/references/design-to-code-architecture.md`](./figma/references/design-to-code-architecture.md) | Устройство генератора Figma → код, формат IR и этапы его разработки.                              |
+| [`figma/references/wireframes.md`](./figma/references/wireframes.md)                                   | Десктопные низкодетализированные вайрфреймы лендингов; переходы к подробным справочникам.         |
+| [`macos/index.md`](./macos/index.md)                                                                   | Проектирование и проверка нативных интерфейсов macOS.                                             |
+| [`timeweb/index.md`](./timeweb/index.md)                                                               | Развёртывание на Timeweb, DNS, почта и HTTPS.                                                     |
+| [`job-application/index.md`](./job-application/index.md)                                               | Персонализированные отклики на вакансии по резюме.                                                |
