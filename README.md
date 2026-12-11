@@ -13,6 +13,10 @@
 ├── global.md
 ├── project-setup/
 │   └── index.md
+├── 3d-modeling/
+│   ├── index.md
+│   └── references/
+│       └── reference-modeling.md
 ├── image-generation/
 │   └── index.md
 ├── diagnostics/
@@ -77,6 +81,8 @@
 | ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------- |
 | [`global.md`](./global.md)                                                                             | Общие правила, план перед правками, маршрутизация и поддержание документации.                     |
 | [`project-setup/index.md`](./project-setup/index.md)                                                  | Git, структура каталогов, именование и хранение ресурсов.                                       |
+| [`3d-modeling/index.md`](./3d-modeling/index.md)                                                       | Выбор инструкций для моделирования, браузерной интеграции и рендеров.                             |
+| [`3d-modeling/references/reference-modeling.md`](./3d-modeling/references/reference-modeling.md)       | Построение формы по референсам, топология, сверка ракурсов и подготовка результата к показу.      |
 | [`image-generation/index.md`](./image-generation/index.md)                                             | Сохранение пропорций и границ содержимого, отсутствие свечения на прозрачных изображениях.        |
 | [`diagnostics/index.md`](./diagnostics/index.md)                                                       | Выбор этапов диагностики неисправностей в приложениях, системе, сети и оборудовании.              |
 | [`diagnostics/references/investigation.md`](./diagnostics/references/investigation.md)                 | Симптомы, исходное состояние, логи и проверяемые гипотезы.                                        |
