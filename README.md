@@ -48,6 +48,9 @@
 │       ├── design-system-components.md
 │       ├── design-system-foundations.md
 │       ├── design-system-quality.md
+│       ├── typography.md
+│       ├── variables.md
+│       ├── spacing.md
 │       ├── layout-basics.md
 │       ├── layout-structure.md
 │       ├── layout-api.md
@@ -100,6 +103,9 @@
 | [`project-documents/references/estimates.md`](./project-documents/references/estimates.md)             | Оценка сроков и стоимости по подтверждённому объёму работ.                                        |
 | [`figma/index.md`](./figma/index.md)                                                                   | Выбор ветки по виду работы в Figma.                                                               |
 | [`figma/references/design-system.md`](./figma/references/design-system.md)                             | Аудит, рефакторинг и внедрение дизайн-системы; переходы к подробным справочникам.                 |
+| [`figma/references/typography.md`](./figma/references/typography.md)                                  | Расчёт кегля, высоты строки и межбуквенного интервала.                                            |
+| [`figma/references/variables.md`](./figma/references/variables.md)                                    | Коллекции, режимы и проверка привязок.                                                            |
+| [`figma/references/spacing.md`](./figma/references/spacing.md)                                        | Измерение отступов, адаптация и расчёт сетки.                                                     |
 | [`figma/references/layout-basics.md`](./figma/references/layout-basics.md)                             | Общие правила компоновки элементов Figma и сохранения ручных правок.                              |
 | [`figma/references/layout-structure.md`](./figma/references/layout-structure.md)                       | Страницы Figma на сетке с переменными; API-нюансы в соседнем справочнике.                         |
 | [`figma/references/design-to-code-sections.md`](./figma/references/design-to-code-sections.md)         | Перенос существующей страницы Figma в код по секциям.                                             |

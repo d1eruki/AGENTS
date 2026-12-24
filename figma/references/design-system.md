@@ -4,6 +4,8 @@
 
 ## Справочники по задаче
 
+- Для расчёта шкалы текста прочитай [typography.md](typography.md), для коллекций, режимов и миграции привязок — [variables.md](variables.md), для измерения и адаптации интервалов — [spacing.md](spacing.md).
+
 - Перед аудитом или изменением Figma прочитай [design-system-discovery.md](design-system-discovery.md) и [design-system-quality.md](design-system-quality.md): там определены источник истины, границы задачи, инварианты и критерии завершения.
 - При создании или изменении компонентов, проверке использования и удалении прочитай [design-system-components.md](design-system-components.md).
 - Перед пробной реализацией или массовой заменой прочитай [design-system-rollout.md](design-system-rollout.md).
