@@ -1,6 +1,54 @@
 # Структура макета Figma — заметки об API
 
-Загружай этот справочник только при написании JavaScript для инструмента записи Figma MCP. Каждый пункт ниже описывает ошибку, которая уже встречалась при построении такой структуры.
+Загружай этот справочник только при написании JavaScript для инструмента записи Figma MCP.
+
+Для перехода на страницу вызывай `await figma.setCurrentPageAsync(page)` вместо прямого присваивания `figma.currentPage`. Перед изменением текста [загрузи шрифты](typography.md). При работе с сеткой используй [правила Grid](layout-grid.md).
+
+## Размеры и выравнивание
+
+Для редактируемой геометрии соблюдай [правила округления](layout-basics.md#целые-значения). Пример для управляемых вручную координат и размеров до установки режимов Auto Layout.
+
+```js
+const px = (value) => Math.round(value);
+
+node.x = px(node.x);
+node.y = px(node.y);
+node.resize(px(width), px(height));
+frame.itemSpacing = px(frame.itemSpacing);
+frame.paddingLeft = px(frame.paddingLeft);
+frame.paddingRight = px(frame.paddingRight);
+```
+
+Используй значения выравнивания осей Figma Plugin API, а не названия CSS:
+
+- начало → `MIN`;
+- конец → `MAX`;
+- центр → `CENTER`;
+- базовая линия → `BASELINE`;
+- не используй `STRETCH` или `FLEX_START` как `counterAxisAlignItems`.
+
+Пример базовой вертикальной компоновки страницы. Для существующего проекта используй его направление, выравнивание и интервалы.
+
+```js
+frame.layoutMode = "VERTICAL";
+frame.resize(pageWidth, frame.height);
+frame.primaryAxisSizingMode = "AUTO";
+frame.counterAxisSizingMode = "FIXED";
+frame.counterAxisAlignItems = "CENTER";
+frame.itemSpacing = 0;
+```
+
+Центрирование содержимого секции в этом примере:
+
+```js
+section.layoutMode = "VERTICAL";
+section.resize(sectionWidth, section.height);
+section.counterAxisAlignItems = "CENTER";
+section.primaryAxisSizingMode = "AUTO";
+section.counterAxisSizingMode = "FIXED";
+```
+
+После заполнения проверь размеры [от вложенных компонентов до страницы](layout-basics.md#доступная-ширина-и-проверка-размеров). После `resize` проверь режимы обеих осей.
 
 ## Привязка контейнера
 
@@ -20,18 +68,12 @@ box.setBoundVariable("paddingLeft", mgVar);
 box.setBoundVariable("paddingRight", mgVar);
 ```
 
-Чтение переменных:
+Сначала проверь привязки аналогичного контейнера. Для чтения переменных используй найденные при аудите идентификаторы. Названия режимов могут совпадать у разных коллекций.
 
 ```js
-const cols = await figma.variables.getLocalVariableCollectionsAsync();
-const grid = cols.find(c => c.modes.some(m => /desktop|tablet|mobile/i.test(m.name)));
-const byName = {};
-for (const id of grid.variableIds) {
-  const v = await figma.variables.getVariableByIdAsync(id);
-  if (v) byName[v.name] = v;
-}
-const bpVar = byName["layout/grid/breakpoint"];
-const mgVar = byName["layout/grid/margin"];
+const bpVar = await figma.variables.getVariableByIdAsync(breakpointId);
+const mgVar = await figma.variables.getVariableByIdAsync(marginId);
+if (!bpVar || !mgVar) throw new Error("Проверь привязки переменных сетки");
 ```
 
 `setBoundVariable` принимает объект переменной или её ID. Если вызов незаметно ничего не делает (свойство остаётся `null`), в этот момент узел не был дочерним элементом `FILL` фрейма с автоматической компоновкой. Исправь порядок операций, а не повторяй вызов.
@@ -149,7 +191,7 @@ for (const b of page.children) {
 return rows;
 ```
 
-`n.visible` имеет значение true и для узла внутри скрытого фрейма, поэтому проверь цепочку родителей, прежде чем объявлять находку ошибкой. Слайды карусели за пределами холста (`x` далеко за краем) размещены там намеренно — сообщи о них, но не «исправляй».
+`n.visible` имеет значение true и для узла внутри скрытого фрейма, поэтому проверь цепочку родителей, прежде чем объявлять находку ошибкой. Если слайд выходит за границы, проверь область просмотра, обрезку и поведение карусели при перелистывании. По одной координате нельзя определить, предусмотрено ли такое размещение.
 
 ## Снимки экрана
 

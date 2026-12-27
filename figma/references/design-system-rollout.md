@@ -2,7 +2,7 @@
 
 ## Продолжение рабочего процесса
 
-Выполняй эти шаги после изучения, поиска аналогов и классификации из [design-system-discovery.md](design-system-discovery.md).
+Выполняй эти шаги после изучения, поиска аналогов и классификации из [design-system-workflow.md](design-system-workflow.md).
 
 ### 4. План компонента
 
